@@ -1,4 +1,4 @@
 # my-first-repo-demo
 this is my first repository 
 <br>
-Author - Sohail Hussain 
+Author - Sohail my first repo 
