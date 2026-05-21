@@ -1,0 +1,104 @@
+[33mcommit 4781e298e6922dcdfc34051fd8b3caa5d3d5f1e5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 20:50:01 2026 +0300
+
+    Add initial content to my-2-file
+
+[33mcommit 9b7cb24d01710e087cd96c37c95246bc48073f17[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 20:29:26 2026 +0300
+
+    README.md
+
+[33mcommit b3ea111f4e8ae01a02b0b8a02ca4a43937d34dbe[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 20:13:54 2026 +0300
+
+    Add print statement to README
+
+[33mcommit e07d8f4d415112ff968039c687e18d1142cac225[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 20:12:41 2026 +0300
+
+    README.md
+
+[33mcommit 41c6372c6e2bb157211d75c7672238412b01c018[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 20:10:49 2026 +0300
+
+    Update README with additional information about Git and GitHub
+
+[33mcommit 841ac1b29ac540953014d63f1a647c6227e9cb57[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 20:09:03 2026 +0300
+
+    Add guidance credit to README
+    
+    Added a line to credit guidance from Abrar.
+
+[33mcommit 6ca3449ff28e0e9b1180cc3372531ff8ae21427e[m
+Merge: 0385fab d49a475
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 19:54:48 2026 +0300
+
+    Merge branch 'main' of https://github.com/sohaildevops123/my-first-repo-demo
+
+[33mcommit 0385fabc65006765fc1bd66b508fe1d0852fc122[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 19:35:24 2026 +0300
+
+    test file
+
+[33mcommit 08329efdb3444794b1033854456b0cd369bcc960[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 19:18:54 2026 +0300
+
+    test file
+
+[33mcommit bb397009f2cc3192f5ac0f9788f07686eb5ae7ea[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 19:00:50 2026 +0300
+
+    added test file
+
+[33mcommit d49a4754368ccddec7403a3d9bcc1149dca6a3a5[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 17:52:43 2026 +0300
+
+    new changes
+
+[33mcommit 3ce650a90d61f957bfc8c980a3c53e32de18ef8b[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 17:50:23 2026 +0300
+
+    new work flow
+
+[33mcommit 45c2e75d168a7d285ae7e94a94e5abdab0c0a831[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 17:36:06 2026 +0300
+
+    portfolio website added
+
+[33mcommit 503f69cc7689f7b44042347fb2f9fe8b64d6bc94[m
+Author: sohaildevops123 <sohaildevopseng.com>
+Date:   Thu May 21 16:09:48 2026 +0300
+
+    Update README and add index.html
+
+[33mcommit 30118117af6e16d04df3ff945d1cd94fe166f87d[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 11:37:31 2026 +0300
+
+    Add line break and author information to README
+
+[33mcommit ce3576dc17b4618b4c7d23063f03c4aeeabdca8b[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 11:36:04 2026 +0300
+
+    Add author information to README
+
+[33mcommit 6c9fb29bfee58ab3b152b2f1db2bca016b80ac75[m
+Author: sohaildevops123 <sohaildevopseng@gmail.com>
+Date:   Thu May 21 11:27:23 2026 +0300
+
+    Initial commit
