@@ -9,3 +9,6 @@ git is tool
 print("hello world")
  <br>
  Learning Git and GitHub step by step.
+ <br>
+ day 3 in git n github
+ 
